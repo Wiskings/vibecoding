@@ -1,0 +1,16 @@
+{
+  "name": "vibecoding",
+  "version": "1.0.0",
+  "description": "vibecoding",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
